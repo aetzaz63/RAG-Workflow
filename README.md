@@ -39,8 +39,8 @@ Relevant document chunks are retrieved
 Gemini LLM generates grounded responses
 
 🏗️ Architecture
-PDF → Chunking → Embeddings → Vector DB
-User Query → Vector Search → Context → LLM → Answer
+  PDF → Chunking → Embeddings → Vector DB
+  User Query → Vector Search → Context → LLM → Answer
 
 🔑 Key Concepts
 
@@ -82,3 +82,11 @@ Reduces hallucinations significantly
 
 This workflow transforms static documents into living knowledge that AI can reason over.
 Embeddings + vectors allow AI to understand meaning, not just words.
+
+
+Images:
+
+<img width="1364" height="682" alt="RAG Pipeline and chat model" src="https://github.com/user-attachments/assets/df28c14d-33a4-48fd-9e6f-55be4121ef58" />
+
+<img width="1365" height="682" alt="RAG screenshot" src="https://github.com/user-attachments/assets/b2b18ac5-150f-4328-b750-a737c29dcb9c" />
+
