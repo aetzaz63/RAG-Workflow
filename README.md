@@ -39,8 +39,8 @@ Relevant document chunks are retrieved
 Gemini LLM generates grounded responses
 
 🏗️ Architecture
-  PDF → Chunking → Embeddings → Vector DB
-  User Query → Vector Search → Context → LLM → Answer
+  1. PDF → Chunking → Embeddings → Vector DB
+  2. User Query → Vector Search → Context → LLM → Answer
 
 🔑 Key Concepts
 
